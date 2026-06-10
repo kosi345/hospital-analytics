@@ -1,0 +1,31 @@
+doctor_id,doctor_name,specialty,years_experience,rating,department_id
+DOC-001,Dr. Emily Smith,Orthopaedic Surgeon,9,3.8,DEPT-002
+DOC-002,Dr. Blessing Williams,Nephrologist,15,3.5,DEPT-002
+DOC-003,Dr. Robert Wilson,Paediatrician,21,3.5,DEPT-004
+DOC-004,Dr. Blessing White,Oncologist,16,4.4,DEPT-001
+DOC-005,Dr. Grace White,Neurologist,10,3.7,DEPT-006
+DOC-006,Dr. Emily Williams,Pulmonologist,5,4.0,DEPT-006
+DOC-007,Dr. Sandra Moore,Cardiologist,25,4.2,DEPT-002
+DOC-008,Dr. Charles Williams,Paediatrician,11,4.7,DEPT-006
+DOC-009,Dr. Peter Davis,Surgeon,3,4.5,DEPT-005
+DOC-010,Dr. Michael Wilson,Surgeon,14,3.9,DEPT-006
+DOC-011,Dr. Grace Thomas,Neurologist,8,4.5,DEPT-002
+DOC-012,Dr. Sandra Miller,Paediatrician,25,3.9,DEPT-008
+DOC-013,Dr. Charles Moore,Paediatrician,9,4.5,DEPT-001
+DOC-014,Dr. Amara Johnson,Neurologist,14,3.9,DEPT-004
+DOC-015,Dr. Peter Anderson,Oncologist,22,4.2,DEPT-008
+DOC-016,Dr. David Moore,General Practitioner,9,4.6,DEPT-005
+DOC-017,Dr. Peter White,Nephrologist,14,4.0,DEPT-003
+DOC-018,Dr. Henry Martin,Surgeon,26,3.6,DEPT-002
+DOC-019,Dr. David Miller,Pulmonologist,21,3.6,DEPT-007
+DOC-020,Dr. Sandra Harris,Paediatrician,10,5.0,DEPT-001
+DOC-021,Dr. Emily Garcia,Orthopaedic Surgeon,26,4.5,DEPT-002
+DOC-022,Dr. Fatima White,General Practitioner,16,3.5,DEPT-005
+DOC-023,Dr. Henry Miller,Paediatrician,5,4.8,DEPT-005
+DOC-024,Dr. Henry Robinson,Oncologist,6,4.1,DEPT-003
+DOC-025,Dr. Blessing Thompson,Cardiologist,21,4.0,DEPT-001
+DOC-026,Dr. Emily Thomas,Orthopaedic Surgeon,9,3.6,DEPT-002
+DOC-027,Dr. Michael Martin,Surgeon,26,4.3,DEPT-003
+DOC-028,Dr. David Martin,Paediatrician,7,3.9,DEPT-007
+DOC-029,Dr. Robert Garcia,Oncologist,24,4.0,DEPT-006
+DOC-030,Dr. Daniel Thompson,Intensivist,5,3.9,DEPT-002

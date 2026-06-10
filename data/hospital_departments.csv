@@ -1,0 +1,9 @@
+department_id,department_name,bed_capacity,department_type
+DEPT-001,Emergency,60,Acute
+DEPT-002,Surgery,40,Surgical
+DEPT-003,ICU,20,Critical Care
+DEPT-004,General Ward,80,General
+DEPT-005,Oncology,35,Specialist
+DEPT-006,Cardiology,45,Specialist
+DEPT-007,Paediatrics,30,Specialist
+DEPT-008,Orthopaedics,35,Surgical

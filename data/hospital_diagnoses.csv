@@ -1,0 +1,16 @@
+diagnosis_id,diagnosis_name,category,is_chronic,min_cost,max_cost
+DIAG-001,Heart Attack,Cardiac,True,15000,25000
+DIAG-002,Hypertension,Cardiac,True,3000,6000
+DIAG-003,Diabetes Type 2,Endocrine,True,4000,8000
+DIAG-004,Pneumonia,Respiratory,False,5000,10000
+DIAG-005,Appendicitis,Gastrointestinal,False,8000,15000
+DIAG-006,Breast Cancer,Oncology,True,20000,45000
+DIAG-007,Lung Cancer,Oncology,True,25000,55000
+DIAG-008,Stroke,Neurological,True,18000,35000
+DIAG-009,Fracture,Orthopaedic,False,6000,12000
+DIAG-010,Asthma,Respiratory,True,2000,5000
+DIAG-011,Kidney Disease,Renal,True,10000,22000
+DIAG-012,COVID-19,Respiratory,False,4000,15000
+DIAG-013,Appendix Removal,Gastrointestinal,False,7000,13000
+DIAG-014,Hip Replacement,Orthopaedic,False,15000,28000
+DIAG-015,Sepsis,Infectious,False,20000,40000
